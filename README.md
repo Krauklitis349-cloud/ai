@@ -103,3 +103,9 @@ python server.py --open
 
 Uz Windows var izmantot [`Play Game.bat`](game-of-life/pocket-party/Play%20Game.bat).
 Detalizētas Pocket Party instrukcijas atrodas [`game-of-life/pocket-party/README.md`](game-of-life/pocket-party/README.md).
+
+## Snake Q-learning
+
+[`snake/q_learning/`](snake/q_learning/) ir pilns tabulārā Q-learning uzdevuma
+piemērs: treniņš, turnīra aģents, paštaisīta karte, animēta mācīšanās un ģenerējama
+vizuālā atskaite. Palaišana un eksperimentu skaidrojums: [`snake/q_learning/README.md`](snake/q_learning/README.md).
