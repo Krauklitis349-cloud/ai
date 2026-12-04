@@ -8,9 +8,9 @@ kopīgo vides API no `snake_env.py`; aģenta politika izmanto Q-tabulu, nevis BF
 No repozitorija saknes:
 
 ```powershell
-python snake\q_learning\live.py
-python snake\q_learning\train.py
-python -m unittest snake.test_snake -v
+python "tic-tac-toe\Arturs bez z\snake\q_learning\live.py"
+python "tic-tac-toe\Arturs bez z\snake\q_learning\train.py"
+python -m unittest discover -s "tic-tac-toe\Arturs bez z\snake" -p test_snake.py -v
 ```
 
 `live.py` uzreiz atver logu, ļauj izvēlēties karti, skatīt čūskas gājienus un

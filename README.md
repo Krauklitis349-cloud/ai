@@ -106,6 +106,14 @@ Detalizētas Pocket Party instrukcijas atrodas [`game-of-life/pocket-party/READM
 
 ## Snake Q-learning
 
-[`snake/q_learning/`](snake/q_learning/) ir pilns tabulārā Q-learning uzdevuma
-piemērs: treniņš, turnīra aģents, paštaisīta karte, animēta mācīšanās un ģenerējama
-vizuālā atskaite. Palaišana un eksperimentu skaidrojums: [`snake/q_learning/README.md`](snake/q_learning/README.md).
+[`tic-tac-toe/Arturs bez z/snake/`](<tic-tac-toe/Arturs bez z/snake/>) satur
+tabulārā Q-learning uzdevuma vidi, treniņu, turnīra aģentu, paštaisīto karti un
+vizuālo atskaiti. Palaišana un eksperimentu skaidrojums:
+[`README.md`](<tic-tac-toe/Arturs bez z/snake/q_learning/README.md>).
+
+## IMDB sentimenta klasifikators
+
+[`tic-tac-toe/Arturs bez z/IMdb/`](<tic-tac-toe/Arturs bez z/IMdb/>) satur datu
+ielādētāju, TF-IDF eksperimentus, interaktīvu klasifikatoru un ģenerētu grafisko
+atskaiti. Palaišana un izmērītie rezultāti:
+[`README.md`](<tic-tac-toe/Arturs bez z/IMdb/README.md>).

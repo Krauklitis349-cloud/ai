@@ -1,0 +1,1 @@
+"""Snake Q-learning project."""
